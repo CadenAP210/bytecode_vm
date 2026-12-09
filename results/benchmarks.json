@@ -1,0 +1,191 @@
+{
+ "versions": {
+  "python3": "Python 3.14.0",
+  "ruby": "ruby 2.6.10p210 (2022-04-12 revision 67958) [universal.arm64e-darwin26]",
+  "node": "v22.23.1"
+ },
+ "times": {
+  "Kestrel": {
+   "fib": {
+    "seconds": 0.4984649999969406,
+    "output": "9227465"
+   },
+   "loop": {
+    "seconds": 1.7202219589962624,
+    "output": "299999995"
+   },
+   "sieve": {
+    "seconds": 0.7279937920029624,
+    "output": "664579"
+   },
+   "trees": {
+    "seconds": 0.5359642499970505,
+    "output": "6553400"
+   },
+   "strings": {
+    "seconds": 0.3623158330010483,
+    "output": "11670000"
+   },
+   "closures": {
+    "seconds": 0.6994117089998326,
+    "output": "30000000"
+   }
+  },
+  "Kestrel, switch dispatch": {
+   "fib": {
+    "seconds": 0.4913343750013155,
+    "output": "9227465"
+   },
+   "loop": {
+    "seconds": 1.6075556249998044,
+    "output": "299999995"
+   },
+   "sieve": {
+    "seconds": 0.7201726249986677,
+    "output": "664579"
+   },
+   "trees": {
+    "seconds": 0.5316645839993726,
+    "output": "6553400"
+   },
+   "strings": {
+    "seconds": 0.36044350000156555,
+    "output": "11670000"
+   },
+   "closures": {
+    "seconds": 0.6432518340006936,
+    "output": "30000000"
+   }
+  },
+  "Kestrel, no optimisations": {
+   "fib": {
+    "seconds": 0.56567725000059,
+    "output": "9227465"
+   },
+   "loop": {
+    "seconds": 2.738325165999413,
+    "output": "299999995"
+   },
+   "sieve": {
+    "seconds": 1.0124140000043553,
+    "output": "664579"
+   },
+   "trees": {
+    "seconds": 0.5762142919993494,
+    "output": "6553400"
+   },
+   "strings": {
+    "seconds": 0.397784541004512,
+    "output": "11670000"
+   },
+   "closures": {
+    "seconds": 1.0065117910053232,
+    "output": "30000000"
+   }
+  },
+  "Python 3": {
+   "fib": {
+    "seconds": 0.5191685829995549,
+    "output": "9227465"
+   },
+   "loop": {
+    "seconds": 3.4977387499966426,
+    "output": "299999995"
+   },
+   "sieve": {
+    "seconds": 1.8029533750013798,
+    "output": "664579"
+   },
+   "trees": {
+    "seconds": 0.48180775000219,
+    "output": "6553400"
+   },
+   "strings": {
+    "seconds": 0.4461472920011147,
+    "output": "11670000"
+   },
+   "closures": {
+    "seconds": 1.2062144169976818,
+    "output": "30000000"
+   }
+  },
+  "Ruby": {
+   "fib": {
+    "seconds": 0.6062211250027758,
+    "output": "9227465"
+   },
+   "loop": {
+    "seconds": 2.656010750004498,
+    "output": "299999995"
+   },
+   "sieve": {
+    "seconds": 0.9869895829979214,
+    "output": "664579"
+   },
+   "trees": {
+    "seconds": 0.4996455000000424,
+    "output": "6553400"
+   },
+   "strings": {
+    "seconds": 0.5705187089988613,
+    "output": "11670000"
+   },
+   "closures": {
+    "seconds": 1.0705363329980173,
+    "output": "30000000"
+   }
+  },
+  "Node, interpreter only": {
+   "fib": {
+    "seconds": 0.5612873749996652,
+    "output": "9227465"
+   },
+   "loop": {
+    "seconds": 0.853166125001735,
+    "output": "299999995"
+   },
+   "sieve": {
+    "seconds": 0.6391730420000385,
+    "output": "664579"
+   },
+   "trees": {
+    "seconds": 0.4165657499979716,
+    "output": "6553400"
+   },
+   "strings": {
+    "seconds": 0.3132268749977811,
+    "output": "11670000"
+   },
+   "closures": {
+    "seconds": 0.6490967919962713,
+    "output": "30000000"
+   }
+  },
+  "Node, with JIT": {
+   "fib": {
+    "seconds": 0.07999020800343715,
+    "output": "9227465"
+   },
+   "loop": {
+    "seconds": 0.09768516600161092,
+    "output": "299999995"
+   },
+   "sieve": {
+    "seconds": 0.19432612499804236,
+    "output": "664579"
+   },
+   "trees": {
+    "seconds": 0.0768000000025495,
+    "output": "6553400"
+   },
+   "strings": {
+    "seconds": 0.18411324999760836,
+    "output": "11670000"
+   },
+   "closures": {
+    "seconds": 0.05669845899683423,
+    "output": "30000000"
+   }
+  }
+ }
+}
