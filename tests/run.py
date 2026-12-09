@@ -2,6 +2,8 @@
 
     python3 tests/run.py build/kestrel [extra flags...]
 
+Pass --exclude=name.ks to skip a file.
+
 `# expect: text` lines give stdout, in order. `# error: text` means the program must fail with a
 message containing that text on stderr (compile errors exit 65, runtime errors 70).
 """
@@ -12,9 +14,11 @@ import sys
 from pathlib import Path
 
 binary, *flags = sys.argv[1:]
+exclude = {f.split("=", 1)[1] for f in flags if f.startswith("--exclude=")}
+flags = [f for f in flags if not f.startswith("--exclude=")]
 root = Path(__file__).parent
 failed = 0
-files = sorted(root.glob("*.ks"))
+files = sorted(p for p in root.glob("*.ks") if p.name not in exclude)
 for path in files:
     src = path.read_text()
     expect = re.findall(r"# expect: ?(.*)", src)

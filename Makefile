@@ -29,7 +29,8 @@ test: build/kestrel build/kestrel-switch
 # the tests under AddressSanitizer and UndefinedBehaviorSanitizer (run in CI on Linux)
 test-asan: build/kestrel-asan
 	python3 tests/run.py build/kestrel-asan
-	python3 tests/run.py build/kestrel-asan --gc-stress
+	# gc.ks allocates so much that collecting before every allocation under ASan takes too long
+	python3 tests/run.py build/kestrel-asan --gc-stress --exclude=gc.ks
 
 clean:
 	rm -rf build

@@ -126,8 +126,8 @@ strings, errors and stack overflow. `make test` runs them four ways:
    development: newly compiled functions and folded strings were briefly unreachable while
    their opcode was being emitted.
 
-CI also runs the suite, including the GC-stress pass, under AddressSanitizer and
-UndefinedBehaviorSanitizer on Linux.
+CI also runs the suite under AddressSanitizer and UndefinedBehaviorSanitizer on Linux, both
+normally and with GC stress (except `gc.ks`, which is too slow with both at once).
 
 ## Benchmarks
 
